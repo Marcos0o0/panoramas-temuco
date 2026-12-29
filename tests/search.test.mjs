@@ -1,14 +1,33 @@
-import {test} from 'node:test'
+import {test, before, after} from 'node:test'
 import assert from 'node:assert/strict'
 import {chromium} from 'playwright'
 import {items} from './demo.mjs'
+
+import {createServer} from 'node:http'
+import {readFile} from 'node:fs/promises'
+
+const server=createServer(async (req,res)=>{
+  if(req.url.startsWith('/_astro/') && !req.url.includes('..')) {
+    res.setHeader('Content-Type',req.url.endsWith('.css')?'text/css':'text/javascript')
+    res.end(await readFile('dist'+req.url))
+    return
+  }
+  if(req.url!=='/') {
+    res.writeHead(404).end()
+    return
+  }
+  res.setHeader('Content-Type','text/html')
+  res.end(await readFile('dist/index.html'))
+})
+before(()=>new Promise(resolve=>server.listen(0,'127.0.0.1',resolve)))
+after(()=>server.close())
 
 for(const width of [390,1280]) test('Búsquedas en '+width, async t=>{
   const browser=await chromium.launch({channel:'chrome'})
   t.after(()=>browser.close())
   const page=await browser.newPage({viewport:{width,height:900}})
   await page.route('**/api/panoramas',route=>route.fulfill({json:items}))
-  await page.goto('http://localhost:4321')
+  await page.goto('http://127.0.0.1:'+server.address().port)
   await page.locator('.card').first().waitFor()
   await page.locator('[data-day=weekend]').click()
   await page.locator('summary').click()
