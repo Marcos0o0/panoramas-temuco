@@ -130,9 +130,13 @@ fn active(db: &Connection) -> Result<Vec<Item>, Box<dyn Error>> {
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn Error>> {
     let path = std::env::var("DB_PATH").unwrap_or_else(|_| "temuco.sqlite".into());
+    let first_start = !std::path::Path::new(&path).try_exists()?;
     let mut db = open(&path)?;
     if let Some(file) = std::env::args().nth(1) {
         return load(&mut db, &std::fs::read_to_string(file)?);
+    }
+    if first_start && std::env::var_os("RAILWAY_VOLUME_MOUNT_PATH").is_some() {
+        load(&mut db, include_str!("../data/temuco.json"))?;
     }
     let db = Arc::new(Mutex::new(db));
     let app = Router::new()
