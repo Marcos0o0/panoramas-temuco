@@ -7,7 +7,7 @@ Consulta pública en español de Chile para residentes, familias y visitantes, d
 3. Mostrar Qué hacer hoy y Dónde pasear, con búsqueda, filtros combinables, accesos por fecha y fichas compartibles. Mostrar precio en CLP, horarios, ubicación, organizador, fuente, revisión y enlaces de ruta y reserva disponibles. Usar America/Santiago.
 4. Revisar anuncios municipales y atractivos de Destino Temuco. Confirmar vigencia del Teatro Municipal. Probar importación de Vamos al Cine a borradores, comprobando la fecha de cartelera. Verificar permisos antes de reutilizar contenidos.
 5. Probar en móvil y escritorio el fin de semana familiar gratis, cine después de las 19 y paseos céntricos. Validar vencimientos, precios desconocidos, horarios por día y duplicados. Ejecutar pruebas y build.
-6. Documentar instalación, fuentes, límites, contribución y capturas reales. Revisar secretos y datos privados en commits pequeños. Comprobar acceso a GitHub y pedir confirmación de licencia MIT propuesta para el código y publicación en Marcos0o0/panoramas-temuco.
+6. Documentar instalación, fuentes, límites, contribución y capturas reales. Revisar secretos y datos privados en commits pequeños. Comprobar acceso a GitHub y publicar en Marcos0o0/panoramas-temuco con la licencia MIT aprobada para el código.
 
 ## Pendiente de decidir
 
@@ -16,4 +16,3 @@ Cada cartelera de cine requiere aprobación manual antes de publicarse. Permisos
 ## Después de la primera versión
 
 Mapa interactivo, recorridos a pie, coste grupal, sugerencias según el clima y envíos moderados.
-

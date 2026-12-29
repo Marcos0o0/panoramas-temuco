@@ -49,6 +49,6 @@ Quedan por confirmar los permisos de reutilización y la frecuencia de actualiza
 
 Con Chrome instalado, ejecuta npm run build y luego npm test. Las pruebas interceptan la API con ejemplos y generan capturas en public para dos anchos. Ejecuta también cargo test y npm run build. Envía cambios pequeños con instrucciones de verificación y referencias originales. Excluye bases, credenciales y datos personales.
 
-Licencia MIT propuesta para el código, pendiente de aprobación. Los contenidos de terceros conservan sus derechos. Redacta descripciones propias y documenta autorización y atribución antes de incorporar fotos o textos ajenos.
+El código se distribuye bajo la [licencia MIT](LICENSE). Los contenidos de terceros conservan sus derechos. Redacta descripciones propias y documenta autorización y atribución antes de incorporar fotos o textos ajenos.
 
 Consulta [el plan](PLAN.md) para las próximas mejoras.
