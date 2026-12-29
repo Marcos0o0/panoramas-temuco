@@ -68,7 +68,7 @@ fn load(db: &mut Connection, input: &str) -> Result<(), Box<dyn Error>> {
             "INSERT INTO items VALUES (?1,?2) ON CONFLICT(id) DO UPDATE SET body=excluded.body",
             params![item.id, serde_json::to_string(&item)?],
         )?;
-        let mut insert = |slot: String| -> rusqlite::Result<()> {
+        let insert = |slot: String| -> rusqlite::Result<()> {
             tx.execute(
                 "INSERT INTO slots VALUES (?1,?2,?3)",
                 params![key, slot, item.id],
