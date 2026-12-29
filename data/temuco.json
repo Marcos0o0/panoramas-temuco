@@ -1,0 +1,17 @@
+[
+  {
+    "id": "plaza-anibal-pinto",
+    "name": "Plaza Aníbal Pinto",
+    "category": "Paseo",
+    "sector": "Centro",
+    "address": "Arturo Prat con Claro Solar",
+    "source": "https://destinotemuco.cl/oficina-de-informacion-turistica/",
+    "reviewed": "2026-12-28",
+    "price": null,
+    "family": true,
+    "indoor": false,
+    "description": "Pasea por la plaza y busca la oficina de turismo frente a la Catedral para pedir un plano de Temuco.",
+    "organizer": "Destino Temuco",
+    "sessions": null
+  }
+]

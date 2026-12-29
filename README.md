@@ -13,7 +13,7 @@ cargo test
 cargo run
 ```
 
-Abre http://localhost:3000. Astro genera archivos estáticos y Axum sirve la web y la API GET /api/panoramas. La base se crea vacía. Usa DB_PATH para elegir el archivo y PORT para el puerto. En Railway Hobby se puede montar un volumen en /data, configurar DB_PATH=/data/temuco.sqlite y ejecutar el binario con dist en el directorio de trabajo.
+Abre http://localhost:3000. Astro genera archivos estáticos y Axum sirve la web y la API GET /api/panoramas. La base se crea vacía. Para cargar la ficha revisada de la plaza Aníbal Pinto ejecuta cargo run -- data/temuco.json. Usa DB_PATH para elegir el archivo y PORT para el puerto. En Railway Hobby se puede montar un volumen en /data, configurar DB_PATH=/data/temuco.sqlite y ejecutar el binario con dist en el directorio de trabajo.
 
 ## Carga y revisión
 
@@ -46,4 +46,3 @@ Con Chrome instalado, ejecuta npm run build y luego npm test. Las pruebas interc
 Licencia MIT propuesta para el código, pendiente de aprobación. Los contenidos de terceros conservan sus derechos. Redacta descripciones propias y documenta autorización y atribución antes de incorporar fotos o textos ajenos.
 
 Consulta [el plan](PLAN.md) para las próximas mejoras.
-
