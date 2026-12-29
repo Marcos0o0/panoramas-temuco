@@ -66,7 +66,7 @@ function render() {
     summary(card,item,slots)
     results.append(card)
   }
-  status.textContent=results.childElementCount ? results.childElementCount+' panoramas' : 'Sin resultados. Prueba otra fecha o ajusta los filtros.'
+  status.textContent=results.childElementCount ? results.childElementCount+(results.childElementCount===1?' panorama':' panoramas') : 'Sin resultados. Prueba otra fecha o ajusta los filtros.'
 }
 function detail() {
   const item=items.find(i=>i.id===location.hash.slice(1))
