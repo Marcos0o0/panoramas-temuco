@@ -2,6 +2,12 @@
 
 Agenda pública y guía de paseos en Temuco, Chile. La portada muestra los eventos de hoy. En Dónde pasear se pueden consultar lugares permanentes. Las fichas tienen enlaces propios con el identificador en el fragmento de la URL.
 
+## Capturas de las pruebas con datos de demostración
+
+![Móvil con filtros de fin de semana, familia y gratuidad](public/agenda-390.png)
+
+![Escritorio con el mismo resultado](public/agenda-1280.png)
+
 ## Desarrollo local
 
 Instala Node 24, npm, Rust estable y las herramientas de compilación de C para SQLite. Ejecuta desde la raíz.
