@@ -1,0 +1,65 @@
+[
+  {
+    "sector": "Centro",
+    "address": "Dirección ficticia",
+    "source": "https://example.org/",
+    "reviewed": "2026-12-28",
+    "description": "Ejemplo para pruebas locales.",
+    "organizer": "Demostración",
+    "family": true,
+    "indoor": false,
+    "price": 0,
+    "id": "feria",
+    "name": "Feria de juegos · Demo",
+    "category": "Feria",
+    "sessions": [
+      {
+        "date": "2027-01-02",
+        "start": "11:00"
+      },
+      {
+        "date": "2027-01-03",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "sector": "Centro",
+    "address": "Dirección ficticia",
+    "source": "https://example.org/",
+    "reviewed": "2026-12-28",
+    "description": "Ejemplo para pruebas locales.",
+    "organizer": "Demostración",
+    "family": true,
+    "indoor": true,
+    "price": null,
+    "id": "cine",
+    "name": "Cine del sur · Demo",
+    "category": "Cine",
+    "sessions": [
+      {
+        "date": "2026-12-28",
+        "start": "18:00"
+      },
+      {
+        "date": "2026-12-28",
+        "start": "20:30"
+      }
+    ]
+  },
+  {
+    "sector": "Centro",
+    "address": "Dirección ficticia",
+    "source": "https://example.org/",
+    "reviewed": "2026-12-28",
+    "description": "Ejemplo para pruebas locales.",
+    "organizer": "Demostración",
+    "family": true,
+    "indoor": false,
+    "price": null,
+    "id": "paseo",
+    "name": "Paseo por el centro · Demo",
+    "category": "Recorrido",
+    "sessions": null
+  }
+]
